@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="hy">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#ffffff" />
+  <meta name="description" content="Անձնական բլոգ՝ մտքեր, պատմություններ և հոդվածներ։" />
+  <title>Իմ բլոգը</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Armenian:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div id="app">
+    <header class="site-header">
+      <a class="brand" href="#/" aria-label="Գլխավոր էջ"><span class="brand-mark">Բ</span><span id="site-name">Իմ բլոգը</span></a>
+      <nav class="main-nav"><a href="#/">Գլխավոր</a><a href="#/about">Իմ մասին</a><a href="#/admin" id="admin-nav" hidden>Կառավարում</a></nav>
+      <div class="header-actions"><button class="btn btn-ghost" id="auth-button">Մուտք</button><button class="menu-toggle" id="menu-toggle" aria-label="Բացել ընտրացանկը">☰</button></div>
+    </header>
+    <main id="main-content" tabindex="-1"></main>
+    <footer class="site-footer"><div><a class="brand footer-brand" href="#/"><span class="brand-mark">Բ</span><span>Իմ բլոգը</span></a><p>Մտքեր, պատմություններ և գաղափարներ։</p></div><div class="footer-right"><a href="#/about">Իմ մասին</a><span>© <span id="year"></span> Բոլոր իրավունքները պաշտպանված են։</span></div></footer>
+  </div>
+  <div id="modal-root"></div>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
